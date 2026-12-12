@@ -1,6 +1,6 @@
 [简体中文](README.cn.md) | English
 
-# LiveCaption Win
+# LiveCaption GUI
 
 Local real-time captions (system audio + microphone, dual track) with English-to-Chinese translation. Fully offline once set up.
 
@@ -8,8 +8,8 @@ Local real-time captions (system audio + microphone, dual track) with English-to
 
 Grab the latest version from the [Releases page](https://github.com/LiveCaption-GUI/livecaption-gui-release/releases/latest).
 
-- Download `LiveCaption-Win-x64.zip`
-- Extract anywhere and run `LiveCaptionWin.exe`
+- Download `LiveCaption-GUI-Win-x64.zip`
+- Extract anywhere and run `LiveCaptionGUI.exe`
 - On first launch the app downloads the speech and translation models automatically; everything runs locally afterwards
 
 ## Updates
