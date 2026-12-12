@@ -1,6 +1,6 @@
-# LiveCaption Win
-
 [English](README.md) | 简体中文
+
+# LiveCaption GUI
 
 本地实时字幕（系统音频 + 麦克风双轨）与英译中翻译，设置完成后完全离线运行。
 
@@ -8,8 +8,8 @@
 
 在 [Releases 页面](https://github.com/LiveCaption-GUI/livecaption-gui-release/releases/latest) 下载最新版本：
 
-1. 下载 `LiveCaption-Win-x64.zip`
-2. 解压到任意目录，双击 `LiveCaptionWin.exe`
+1. 下载 \`LiveCaption-GUI-Win-x64.zip\`
+2. 解压到任意目录，双击 \`LiveCaptionGUI.exe\`
 3. 首次启动会自动下载识别与翻译模型，之后完全离线运行
 
 ## 更新
