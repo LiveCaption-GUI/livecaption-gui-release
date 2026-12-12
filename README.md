@@ -1,6 +1,20 @@
-# LiveCaption Win Releases
+# LiveCaption Win
 
-本仓库仅存放 LiveCaption Win 的安装包（zip 附件），不包含源码。
+Local real-time captions (system audio + microphone, dual track) with English-to-Chinese translation. Fully offline once set up.
 
-- 下载最新版：https://github.com/LiveCaption-GUI/livecaption-win-releases/releases/latest
-- 应用内更新自动使用本仓库，无需任何配置
+## Download
+
+Grab the latest version from the [Releases page](https://github.com/LiveCaption-GUI/livecaption-gui-release/releases/latest).
+
+- Download `LiveCaption-Win-x64.zip`
+- Extract anywhere and run `LiveCaptionWin.exe`
+- On first launch the app downloads the speech and translation models automatically; everything runs locally afterwards
+
+## Updates
+
+The app checks for updates on startup and offers one-click in-app updates — no manual downloads needed.
+
+## Requirements
+
+- Windows 10 22H2 or later / Windows 11
+- NVIDIA GPU recommended for best speed (optional — the app runs on CPU as well)
