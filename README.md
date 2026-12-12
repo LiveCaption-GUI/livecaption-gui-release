@@ -1,3 +1,5 @@
+[简体中文](README.cn.md) | English
+
 # LiveCaption Win
 
 Local real-time captions (system audio + microphone, dual track) with English-to-Chinese translation. Fully offline once set up.
