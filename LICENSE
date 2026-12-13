@@ -1,0 +1,37 @@
+LiveCaption GUI — Software License Agreement
+============================================
+
+Copyright (c) 2026 LiveCaption GUI. All rights reserved.
+
+LiveCaption GUI is licensed, not sold. By installing or using the
+application you accept the terms below.
+
+1. Grant. You may install and use the application binaries obtained
+   from the official release page on up to two (2) devices per valid
+   license code.
+
+2. Free features. Speech recognition (transcription), speaker
+   diarization and floating captions are free to use.
+
+3. Paid features. Translation requires a valid license code purchased
+   from https://livecaption-gui.app/#buy. One code may be activated on
+   up to two (2) devices.
+
+4. Restrictions. You may not redistribute, sublicense, rent, or resell
+   the application binaries, and you may not reverse engineer or create
+   derivative works of them, except as permitted by applicable law.
+
+5. Third-party components. The livecaption engine and the
+   recognition/translation models are downloaded at runtime and remain
+   subject to their respective license terms.
+
+6. No warranty. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF
+   ANY KIND, EXPRESS OR IMPLIED. IN NO EVENT SHALL THE AUTHORS BE
+   LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY.
+
+许可说明（中文摘要，以英文原文为准）
+------------------------------------
+本软件按许可使用而非出售。语音识别功能免费；翻译功能需购买激活码
+（https://livecaption-gui.app/#buy），一个激活码最多在 2 台设备使用。
+禁止再分发、转授权、逆向工程或制作衍生作品。软件按"现状"提供，不附
+任何担保。
